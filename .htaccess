@@ -1,3 +1,4 @@
+Redirect 301 /blog/best-moving-company-jeddah/ https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
 Redirect 301 /cities/furniture-moving-company-in-jeddah-and-riyadh/ https://almukhtar-moving.com/cities/jeddah-to-riyadh/
 RewriteEngine On
 
@@ -114,8 +115,8 @@ Redirect 301 /blog/furniture-storage-in-jeddah/ https://almukhtar-moving.com/fur
 Redirect 301 /blog/furniture-storage-in-jeddah https://almukhtar-moving.com/furniture-storage-warehouses-in-jeddah/
 
 # المجموعة 5: أفضل شركة نقل عفش - توحيد تحت best-moving-company-jeddah
-Redirect 301 /blog/best-furniture-moving-companies-in-jeddah/ https://almukhtar-moving.com/blog/best-moving-company-jeddah/
-Redirect 301 /blog/best-furniture-moving-companies-in-jeddah https://almukhtar-moving.com/blog/best-moving-company-jeddah/
+Redirect 301 /blog/best-furniture-moving-companies-in-jeddah/ https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
+Redirect 301 /blog/best-furniture-moving-companies-in-jeddah https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
 
 # المجموعة 6: أرخص شركة نقل عفش - توحيد تحت cheapest-furniture-moving-company
 Redirect 301 /blog/cheap-furniture-moving-jeddah/ https://almukhtar-moving.com/blog/cheapest-furniture-moving-company-in-jeddah/

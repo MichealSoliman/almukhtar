@@ -61,211 +61,219 @@
     <link rel="stylesheet" href="../style.css">
     
     <script type="application/ld+json">
-      {
-        "@context": "https://schema.org",
-        "@graph": [
-          {
-            "@type": "Service",
-            "@id": "https://almukhtar-moving.com/#service",
-            "name": "نقل عفش شقق بجدة",
-            "serviceType": "نقل عفش الشقق",
-            "provider": {
-              "@id": "https://almukhtar-moving.com/#organization",
-              "@type": "MovingCompany",
-              "name": "شركة المختار لنقل العفش بجدة",
-              "url": "https://almukhtar-moving.com/",
-              "telephone": "+966561110020",
-              "logo": "https://almukhtar-moving.com/assets/img/logo.webp"
-            },
-            "areaServed": {
-              "@type": "City",
-              "name": "جدة"
-            }
-          },
-          {
-            "@type": "FAQPage",
-            "@id": "https://almukhtar-moving.com/#faq",
-            "mainEntity": [
-              {
-                "@type": "Question",
-                "name": "ما الذي تشمل خدمة نقل عفش الشقق بجدة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن أن تشمل نقل غرف النوم والكنب والمجالس والطاولات والأجهزة المنزلية والقطع الأخرى، مع إمكانية إضافة الفك والتغليف والتركيب حسب الاتفاق."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل عفش شقة كاملة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، يمكن نقل محتويات الشقة بالكامل بعد تحديد كمية الأثاث والخدمات المطلوبة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل خدمة نقل الشقق تشمل الفك والتركيب؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يعتمد ذلك على نطاق الخدمة المتفق عليه. يجب التأكد من وجود الفك والتركيب ضمن العرض قبل بدء العمل."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يتم تغليف الأثاث قبل النقل؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن تغليف القطع التي تحتاج إلى حماية، ويختلف مستوى التغليف حسب نوع الأثاث وحساسيته."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل العفش من دور مرتفع؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن تحديد طريقة النقل بناءً على رقم الدور ووجود المصعد وأبعاد الأثاث والمداخل والسلالم."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل عفش شقة بدون مصعد؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن تقييم إمكانية استخدام السلالم بحسب عدد الطوابق وحجم القطع وممرات المبنى، مع تحديد ظروف الوصول قبل الاتفاق."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل العفش بالمصعد؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، إذا كانت أبعاد المصعد تسمح بإدخال القطع. وقد تحتاج بعض القطع الكبيرة إلى الفك أو إلى طريقة أخرى مناسبة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يتم نقل الدواليب الكبيرة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن نقلها بعد تقييم حجمها وطريقة تركيبها والمداخل التي ستمر من خلالها، وقد تحتاج إلى فك بعض الأجزاء."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل غرف النوم ضمن نقل الشقة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، ويمكن نقل الأسرة والدواليب والتسريحات والمرايا والمراتب والكومودينو حسب نطاق الخدمة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل مطبخ الشقة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن نقل مكونات المطبخ القابلة للفك والنقل حسب تصميمها وحالتها، مع التعامل المناسب مع توصيلات المياه والكهرباء والغاز عند الحاجة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يتم نقل الأجهزة المنزلية؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن نقل الأجهزة المناسبة للنقل حسب تعليمات كل جهاز، مع فصل التوصيلات التي تتطلب تدخلًا متخصصًا."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل شقة مفروشة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، ويمكن تحديد قطع الأثاث والمحتويات المطلوب نقلها، مع فصل الأغراض الشخصية قبل التحميل."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل العفش من شقة إلى أخرى داخل جدة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، يمكن تنظيم النقل بين الشقق داخل جدة وفق موقع الاستلام والوصول وكمية الأثاث والخدمات المطلوبة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل تختلف تكلفة نقل الشقق حسب عدد الغرف؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، لأن عدد الغرف يرتبط عادة بكمية الأثاث، لكن التكلفة تتأثر أيضًا بحجم القطع والمسافة والطوابق والفك والتغليف والتركيب."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن معرفة تكلفة النقل من الصور؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يمكن أن تساعد الصور في تقدير حجم الأثاث بصورة مبدئية، لكن ظروف المبنى والمداخل والمصاعد قد تؤثر أيضًا على التكلفة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يجب إفراغ الدواليب قبل النقل؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يفضل إفراغ الدواليب والأدراج لتقليل الوزن وحماية المحتويات وتسهيل حركة الأثاث."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل العفش دون تغليف؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "قد يمكن نقل بعض القطع دون تغليف كامل، لكن القطع الحساسة أو القابلة للخدش تستفيد من الحماية المناسبة."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "هل يمكن نقل العفش إلى شقة جديدة في مبنى متعدد الأدوار؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "نعم، بعد تحديد أبعاد المصعد والمداخل والسلالم والقطع المطلوب نقلها."
-                }
-              },
-              {
-                "@type": "Question",
-                "name": "ما الذي يحدد وقت نقل الشقة؟",
-                "acceptedAnswer": {
-                  "@type": "Answer",
-                  "text": "يعتمد الوقت على كمية الأثاث والحاجة إلى الفك والتغليف والطابق والمصعد والمسافة وسهولة الوصول إلى الموقعين."
-                }
-              }
-            ]
-          },
-          {
-            "@type": "BreadcrumbList",
-            "itemListElement": [
-              {
-                "@type": "ListItem",
-                "position": 1,
-                "name": "الرئيسية",
-                "item": "https://almukhtar-moving.com/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 2,
-                "name": "خدماتنا",
-                "item": "https://almukhtar-moving.com/services/"
-              },
-              {
-                "@type": "ListItem",
-                "position": 3,
-                "name": "نقل عفش شقق بجدة",
-                "item": "https://almukhtar-moving.com/apartment-furniture-moving-jeddah/"
-              }
-            ]
-          }
-        ]
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Service",
+      "@id": "https://almukhtar-moving.com/#service",
+      "name": "نقل عفش شقق بجدة",
+      "serviceType": "نقل عفش الشقق",
+      "provider": {
+        "@id": "https://almukhtar-moving.com/#organization",
+        "@type": "MovingCompany",
+        "name": "شركة المختار لنقل العفش بجدة",
+        "url": "https://almukhtar-moving.com/",
+        "telephone": "+966533553620",
+        "logo": "https://almukhtar-moving.com/assets/img/logo.webp"
+      },
+      "areaServed": {
+        "@type": "City",
+        "name": "جدة"
       }
-    </script>
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://almukhtar-moving.com/#faq",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "ما الذي تشمل خدمة نقل عفش الشقق بجدة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن أن تشمل نقل غرف النوم والكنب والمجالس والطاولات والأجهزة المنزلية والقطع الأخرى، مع إمكانية إضافة الفك والتغليف والتركيب حسب الاتفاق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل عفش شقة كاملة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يمكن نقل محتويات الشقة بالكامل بعد تحديد كمية الأثاث والخدمات المطلوبة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل غرفة واحدة فقط من الشقة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يمكن نقل غرفة نوم أو غرفة أطفال أو مجموعة محددة من القطع دون نقل جميع محتويات الشقة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل خدمة نقل الشقق تشمل الفك والتركيب؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد ذلك على نطاق الخدمة المتفق عليه. يجب التأكد من وجود الفك والتركيب ضمن العرض قبل بدء العمل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يتم تغليف الأثاث قبل النقل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن تغليف القطع التي تحتاج إلى حماية، ويختلف مستوى التغليف حسب نوع الأثاث وحساسيته."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل العفش من دور مرتفع؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن تحديد طريقة النقل بناءً على رقم الدور ووجود المصعد وأبعاد الأثاث والمداخل والسلالم."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل عفش شقة بدون مصعد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن تقييم إمكانية استخدام السلالم بحسب عدد الطوابق وحجم القطع وممرات المبنى، مع تحديد ظروف الوصول قبل الاتفاق."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل العفش بالمصعد؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، إذا كانت أبعاد المصعد تسمح بإدخال القطع. وقد تحتاج بعض القطع الكبيرة إلى الفك أو إلى طريقة أخرى مناسبة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يتم نقل الدواليب الكبيرة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن نقلها بعد تقييم حجمها وطريقة تركيبها والمداخل التي ستمر من خلالها، وقد تحتاج إلى فك بعض الأجزاء."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل غرف النوم ضمن نقل الشقة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، ويمكن نقل الأسرة والدواليب والتسريحات والمرايا والمراتب والكومودينو حسب نطاق الخدمة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل مطبخ الشقة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن نقل مكونات المطبخ القابلة للفك والنقل حسب تصميمها وحالتها، مع التعامل المناسب مع توصيلات المياه والكهرباء والغاز عند الحاجة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يتم نقل الأجهزة المنزلية؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن نقل الأجهزة المناسبة للنقل حسب تعليمات كل جهاز، مع فصل التوصيلات التي تتطلب تدخلًا متخصصًا."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل شقة مفروشة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، ويمكن تحديد قطع الأثاث والمحتويات المطلوب نقلها، مع فصل الأغراض الشخصية قبل التحميل."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل العفش من شقة إلى أخرى داخل جدة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، يمكن تنظيم النقل بين الشقق داخل جدة وفق موقع الاستلام والوصول وكمية الأثاث والخدمات المطلوبة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل تختلف تكلفة نقل الشقق حسب عدد الغرف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، لأن عدد الغرف يرتبط عادة بكمية الأثاث، لكن التكلفة تتأثر أيضًا بحجم القطع والمسافة والطوابق والفك والتغليف والتركيب."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن معرفة تكلفة النقل من الصور؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يمكن أن تساعد الصور في تقدير حجم الأثاث بصورة مبدئية، لكن ظروف المبنى والمداخل والمصاعد قد تؤثر أيضًا على التكلفة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يجب إفراغ الدواليب قبل النقل؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يفضل إفراغ الدواليب والأدراج لتقليل الوزن وحماية المحتويات وتسهيل حركة الأثاث."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل العفش دون تغليف؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "قد يمكن نقل بعض القطع دون تغليف كامل، لكن القطع الحساسة أو القابلة للخدش تستفيد من الحماية المناسبة."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "هل يمكن نقل العفش إلى شقة جديدة في مبنى متعدد الأدوار؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "نعم، بعد تحديد أبعاد المصعد والمداخل والسلالم والقطع المطلوب نقلها."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "ما الذي يحدد وقت نقل الشقة؟",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "يعتمد الوقت على كمية الأثاث والحاجة إلى الفك والتغليف والطابق والمصعد والمسافة وسهولة الوصول إلى الموقعين."
+          }
+        }
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "الرئيسية",
+          "item": "https://almukhtar-moving.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "خدماتنا",
+          "item": "https://almukhtar-moving.com/services/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "نقل عفش شقق بجدة",
+          "item": "https://almukhtar-moving.com/apartment-furniture-moving-jeddah/"
+        }
+      ]
+    }
+  ]
+}
+</script>
     
     <style>
         :root {
@@ -306,12 +314,12 @@
     <div class="progress-bar" id="progressBar"></div>
 
     <!-- Floating Buttons -->
-    <a href="https://wa.me/966561110020" class="floating-btn w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition"><i class="fab fa-whatsapp"></i></a>
-    <a href="tel:0561110020" class="floating-btn-2 w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-blue-700 transition"><i class="fas fa-phone-alt"></i></a>
+    <a href="https://wa.me/966533553620" class="floating-btn w-16 h-16 bg-green-500 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-green-600 transition"><i class="fab fa-whatsapp"></i></a>
+    <a href="tel:0533553620" class="floating-btn-2 w-16 h-16 bg-blue-600 text-white rounded-full flex items-center justify-center text-2xl shadow-lg hover:bg-blue-700 transition"><i class="fas fa-phone-alt"></i></a>
 
     <!-- Navbar -->
         <div id="site-navbar"></div>
-    <script src="/assets/js/load-navbar.js"></script>
+    <script src="/assets/js/load-navbar.js?v=20261201"></script>
 
     <!-- Hero Section -->
     <section class="bg-gradient-to-b from-gray-900 to-gray-800 text-white py-20">
@@ -325,8 +333,8 @@
                     <a href="https://almukhtar-moving.com/" class="underline font-bold hover:text-gold-300">شركة نقل عفش جدة</a> المتخصصة في <span class="keyword-highlight secondary-keyword">نقل عفش شقق بجدة</span> مع تجهيز الأثاث وفكه وتغليفه وتحميله ونقله إلى الشقة الجديدة
                 </p>
                 <div class="flex flex-col sm:flex-row justify-center gap-4">
-                    <a href="tel:0561110020" class="gold-bg text-white px-8 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition flex items-center justify-center"><i class="fas fa-phone ml-2"></i> اتصل الآن: 0561110020</a>
-                    <a href="https://wa.me/966561110020" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition flex items-center justify-center"><i class="fab fa-whatsapp ml-2"></i> واتساب: 0561110020</a>
+                    <a href="tel:0533553620" class="gold-bg text-white px-8 py-4 rounded-lg font-bold text-lg hover:opacity-90 transition flex items-center justify-center"><i class="fas fa-phone ml-2"></i> اتصل الآن: 0533553620</a>
+                    <a href="https://wa.me/966533553620" class="bg-green-600 text-white px-8 py-4 rounded-lg font-bold text-lg hover:bg-green-700 transition flex items-center justify-center"><i class="fab fa-whatsapp ml-2"></i> واتساب: 0533553620</a>
                 </div>
             </div>
         </div>
@@ -380,9 +388,9 @@
                     <div class="bg-gradient-to-r from-blue-900 to-blue-700 text-white rounded-2xl shadow-lg p-6">
                         <h3 class="text-xl font-bold mb-4">تواصل معنا</h3>
                         <div class="space-y-4">
-                            <div class="flex items-center"><div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center ml-3"><i class="fas fa-phone"></i></div><div><p class="text-sm opacity-80">الهاتف</p><a href="tel:0561110020" class="text-lg font-bold">0561110020</a></div></div>
-                            <div class="flex items-center"><div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center ml-3"><i class="fab fa-whatsapp"></i></div><div><p class="text-sm opacity-80">واتساب</p><a href="https://wa.me/966561110020" class="text-lg font-bold">0561110020</a></div></div>
-                            <a href="https://wa.me/966561110020" class="block w-full bg-white text-blue-700 py-3 rounded-lg font-bold text-center hover:bg-gray-100 transition"><i class="fab fa-whatsapp ml-2"></i>تواصل عبر واتساب</a>
+                            <div class="flex items-center"><div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center ml-3"><i class="fas fa-phone"></i></div><div><p class="text-sm opacity-80">الهاتف</p><a href="tel:0533553620" class="text-lg font-bold">0533553620</a></div></div>
+                            <div class="flex items-center"><div class="w-10 h-10 rounded-full bg-white/20 flex items-center justify-center ml-3"><i class="fab fa-whatsapp"></i></div><div><p class="text-sm opacity-80">واتساب</p><a href="https://wa.me/966533553620" class="text-lg font-bold">0533553620</a></div></div>
+                            <a href="https://wa.me/966533553620" class="block w-full bg-white text-blue-700 py-3 rounded-lg font-bold text-center hover:bg-gray-100 transition"><i class="fab fa-whatsapp ml-2"></i>تواصل عبر واتساب</a>
                         </div>
                     </div>
                 </div>
@@ -402,7 +410,7 @@
                         </div>
                         <div class="md:w-1/3"><img src="../assets/img/furniture-moving-in-Jeddah.webp" alt="تجهيز أثاث شقة للنقل في جدة" class="rounded-xl shadow-md w-full h-full" width="1024" height="633"></div>
                     </div>
-                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>احصل على عرض سعر مجاني</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب للاستشارة</a></div>
+                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>احصل على عرض سعر مجاني</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب للاستشارة</a></div>
                 </section>
 
                 <!-- H2: ماذا تشمل الخدمة -->
@@ -425,7 +433,7 @@
                         <li>إعادة تركيب الأجزاء التي تم فكها إذا كانت الخدمة تشمل ذلك.</li>
                     </ul>
                     <p class="mb-4 text-lg">ويتم تحديد الأعمال المطلوبة قبل بدء النقل حتى يعرف العميل ما يشمله العرض وما يحتاج إلى اتفاق منفصل.</p>
-                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب خدمة نقل الشقق</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لحجز موعد</a></div>
+                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب خدمة نقل الشقق</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لحجز موعد</a></div>
                 </section>
 
                 <!-- H2: نقل من شقة إلى شقة -->
@@ -450,7 +458,7 @@
                 <!-- H2: نقل داخل جدة وبين الأحياء -->
                 <section id="within-jeddah" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش الشقق داخل جدة وبين الأحياء</h2>
-                    <p class="mb-4 text-lg">يمكن تنظيم نقل الأثاث من شقة إلى أخرى داخل أحياء جدة المختلفة بحسب نطاق الخدمة الفعلي.</p>
+                    <p class="mb-4 text-lg">يمكن تنظيم نقل الأثاث من شقة إلى أخرى داخل أحياء جدة المختلفة بحسب نطاق الخدمة الفعلي. وتجد طبيعة النقل في كل حي من أحياء جدة في <a href="/areas/" class="text-blue-700 font-bold hover:underline">دليل أحياء جدة</a>.</p>
                     <p class="mb-4">وقد يكون النقل بين شقتين في الحي نفسه، أو بين حي وآخر داخل المدينة. ولا تعتمد تكلفة النقل على المسافة وحدها، بل تتأثر أيضًا بكمية الأثاث وعدد القطع التي تحتاج إلى فك وتغليف وظروف الوصول إلى المبنيين.</p>
                     <p class="mb-4 text-lg">لذلك يفضل تحديد حي الاستلام وحي الوصول عند طلب الخدمة، إلى جانب وصف حجم العفش والخدمات المطلوبة.</p>
                 </section>
@@ -458,7 +466,7 @@
                 <!-- H2: نقل الشقق المفروشة -->
                 <section id="furnished" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش الشقق المفروشة</h2>
-                    <p class="mb-4 text-lg">تحتاج الشقة المفروشة إلى تجهيز يراعي وجود الأثاث والمحتويات داخل الغرف، مع تحديد القطع التي ستُنقل والأغراض التي ستبقى في مكانها.</p>
+                    <p class="mb-4 text-lg">تحتاج الشقة المفروشة إلى تجهيز يراعي وجود الأثاث والمحتويات داخل الغرف، مع تحديد القطع التي ستُنقل والأغراض التي ستبقى في مكانها. وتكثر الشقق المفروشة والفندقية في أحياء مثل <a href="/areas/hayu-alhamraa/" class="text-blue-700 font-bold hover:underline">الحمراء</a> و<a href="/areas/hayu-mushrifa/" class="text-blue-700 font-bold hover:underline">مشرفة</a> و<a href="/areas/hayu-alnahda/" class="text-blue-700 font-bold hover:underline">النهضة</a>، وننقل منها مقتنياتك فقط دون أثاث الوحدة.</p>
                     <p class="mb-4 font-bold">وقد يشمل النقل:</p>
                     <ul class="list-disc mr-6 mb-6 space-y-2 text-lg">
                         <li>الأسرة والمراتب.</li>
@@ -509,7 +517,7 @@
                 <!-- H2: نقل شقق صغيرة -->
                 <section id="small-apartments" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش شقق صغيرة بجدة</h2>
-                    <p class="mb-4 text-lg">تختلف الشقق الصغيرة في عدد الغرف وكمية الأثاث، وقد تحتوي على عدد محدود من القطع الكبيرة مع مجموعة من الصناديق والأغراض الشخصية.</p>
+                    <p class="mb-4 text-lg">تختلف الشقق الصغيرة في عدد الغرف وكمية الأثاث، وقد تحتوي على عدد محدود من القطع الكبيرة مع مجموعة من الصناديق والأغراض الشخصية. وتنتشر الاستوديوهات والشقق الصغيرة في أحياء مثل <a href="/areas/hayu-alnaeem/" class="text-blue-700 font-bold hover:underline">النعيم</a> و<a href="/areas/hayu-alsamer/" class="text-blue-700 font-bold hover:underline">السامر</a> و<a href="/areas/hayu-almarwa/" class="text-blue-700 font-bold hover:underline">المروة</a>.</p>
                     <p class="mb-4 font-bold">ويتم تحديد حجم النقل بحسب:</p>
                     <ul class="list-disc mr-6 mb-6 space-y-2 text-lg">
                         <li>عدد الغرف.</li>
@@ -562,7 +570,7 @@
                 <!-- H2: نقل بالمصعد -->
                 <section id="elevator" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش الشقق بالمصعد</h2>
-                    <p class="mb-4 text-lg">وجود مصعد مناسب قد يسهل نقل الأثاث، لكن يجب التأكد من أن أبعاد المصعد تسمح بمرور القطع المطلوب نقلها.</p>
+                    <p class="mb-4 text-lg">وجود مصعد مناسب قد يسهل نقل الأثاث، لكن يجب التأكد من أن أبعاد المصعد تسمح بمرور القطع المطلوب نقلها. وفي الأبراج، كما في <a href="/areas/hayu-almarjan/" class="text-blue-700 font-bold hover:underline">حي المرجان</a>، يُحجَز مصعد الخدمة مع إدارة البرج قبل الموعد.</p>
                     <p class="mb-4 font-bold">ويفضل قبل موعد النقل معرفة:</p>
                     <ul class="list-disc mr-6 mb-6 space-y-2 text-lg">
                         <li>عرض باب المصعد.</li>
@@ -577,7 +585,7 @@
                 <!-- H2: نقل بدون مصعد -->
                 <section id="no-elevator" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش الشقق بدون مصعد</h2>
-                    <p class="mb-4 text-lg">في المباني التي لا يوجد بها مصعد مناسب، يجب تقييم السلالم والممرات قبل تحريك الأثاث.</p>
+                    <p class="mb-4 text-lg">في المباني التي لا يوجد بها مصعد مناسب، يجب تقييم السلالم والممرات قبل تحريك الأثاث. وهذا شائع في العمائر القديمة في أحياء مثل <a href="/areas/hayu-alruwais/" class="text-blue-700 font-bold hover:underline">الرويس</a> و<a href="/areas/hayu-alsharafiyah/" class="text-blue-700 font-bold hover:underline">الشرفية</a>.</p>
                     <p class="mb-4 font-bold">وتشمل العوامل المهمة:</p>
                     <ul class="list-disc mr-6 mb-6 space-y-2 text-lg">
                         <li>عدد الطوابق.</li>
@@ -715,7 +723,7 @@
                         <li>بعض وحدات التخزين.</li>
                     </ul>
                     <p class="mb-4 text-lg">بعد النقل يمكن إعادة تركيب الأجزاء التي تسمح حالتها وطريقة تصميمها بذلك، وفق نطاق الخدمة المتفق عليه. يمكن الاطلاع على خدمة <a href="/furniture-dismantling-and-assembly-in-jeddah/" class="text-blue-700 font-bold hover:underline">فك وتركيب العفش بجدة</a> لمعرفة التفاصيل.</p>
-                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>طلب فك وتركيب الشقة</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لاستقدام نجار</a></div>
+                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>طلب فك وتركيب الشقة</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لاستقدام نجار</a></div>
                 </section>
 
                 <!-- H2: تغليف عفش الشقق -->
@@ -733,7 +741,7 @@
                     </ul>
                     <p class="mb-4">ولا تحتاج جميع القطع إلى المستوى نفسه من التغليف؛ فالزجاج والمرايا والأسطح الحساسة تحتاج إلى تعامل يختلف عن الملابس والمفروشات والقطع الأقل حساسية.</p>
                     <p class="mb-4 text-lg">يمكن الاطلاع على خدمة <a href="/blog/furniture-packing/" class="text-blue-700 font-bold hover:underline">تغليف العفش بجدة</a> لمعرفة تفاصيل التغليف عند الحاجة إلى خدمة مستقلة.</p>
-                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>طلب خدمة تغليف الشقة</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لمعرفة أسعار التغليف</a></div>
+                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>طلب خدمة تغليف الشقة</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لمعرفة أسعار التغليف</a></div>
                 </section>
 
                 <!-- H2: تحميل العفش -->
@@ -795,7 +803,7 @@
                 <!-- H2: نقل الشقق المستأجرة -->
                 <section id="rented" class="bg-white rounded-2xl shadow-lg p-8 mb-8">
                     <h2 class="text-3xl font-bold mb-6 section-title">نقل عفش الشقق المستأجرة</h2>
-                    <p class="mb-4 text-lg">قد يحتاج المستأجر إلى نقل الأثاث عند انتهاء عقد الإيجار أو الانتقال إلى شقة أخرى.</p>
+                    <p class="mb-4 text-lg">قد يحتاج المستأجر إلى نقل الأثاث عند انتهاء عقد الإيجار أو الانتقال إلى شقة أخرى. وفي الأحياء التي يكثر فيها الإيجار مثل <a href="/areas/hayu-alsalama/" class="text-blue-700 font-bold hover:underline">السلامة</a> و<a href="/areas/hayu-mushrifa/" class="text-blue-700 font-bold hover:underline">مشرفة</a>، رتّب موعد النقل قبل تاريخ تسليم الشقة بيوم أو يومين.</p>
                     <p class="mb-4 font-bold">وفي هذه الحالة من المفيد تحديد:</p>
                     <ul class="list-disc mr-6 mb-6 space-y-2 text-lg">
                         <li>موعد إخلاء الشقة القديمة.</li>
@@ -865,7 +873,7 @@
                         <li>الحاجة إلى الفك والتركيب.</li>
                     </ul>
                     <p class="mb-4 text-lg">ويمكن إرسال صور واضحة للقطع الكبيرة عند الحاجة إلى تقدير مبدئي.</p>
-                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>احصل على عرض سعر دقيق</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لمعرفة السعر</a></div>
+                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>احصل على عرض سعر دقيق</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لمعرفة السعر</a></div>
                 </section>
 
                 <!-- H2: خطوات نقل العفش -->
@@ -884,7 +892,7 @@
                         <div class="step-card bg-gray-50 p-4 rounded-lg"><div class="flex items-center mb-2"><div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center ml-3">9</div><h3 class="font-bold">التنزيل</h3></div><p class="text-sm">إدخال القطع إلى الشقة ووضعها في الأماكن المتفق عليها.</p></div>
                         <div class="step-card bg-gray-50 p-4 rounded-lg"><div class="flex items-center mb-2"><div class="w-10 h-10 bg-primary text-white rounded-full flex items-center justify-center ml-3">10</div><h3 class="font-bold">إعادة التركيب</h3></div><p class="text-sm">تركيب الأجزاء التي يشملها الاتفاق والتأكد من اكتمال الأعمال المطلوبة.</p></div>
                     </div>
-                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب معاينة مجانية</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لتحديد الخطوات</a></div>
+                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب معاينة مجانية</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب لتحديد الخطوات</a></div>
                 </section>
 
                 <!-- H2: كيف تستعد -->
@@ -902,7 +910,7 @@
                         <li>التأكد من جاهزية المصعد والمداخل.</li>
                         <li>تجهيز الشقة الجديدة لاستقبال الأثاث.</li>
                     </ul>
-                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب خطة نقل مخصصة</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب للحصول على نصائح</a></div>
+                    <div class="flex gap-3 justify-start mt-4"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-phone-alt ml-2"></i>اطلب خطة نقل مخصصة</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>واتساب للحصول على نصائح</a></div>
                 </section>
 
                 <!-- H2: أخطاء يجب تجنبها -->
@@ -960,7 +968,7 @@
                         <div class="faq-item"><div class="faq-question">19. هل يمكن نقل العفش إلى شقة جديدة في مبنى متعدد الأدوار؟ <i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>نعم، بعد تحديد أبعاد المصعد والمداخل والسلالم والقطع المطلوب نقلها.</p></div></div>
                         <div class="faq-item"><div class="faq-question">20. ما الذي يحدد وقت نقل الشقة؟ <i class="fas fa-chevron-down"></i></div><div class="faq-answer"><p>يعتمد الوقت على كمية الأثاث والحاجة إلى الفك والتغليف والطابق والمصعد والمسافة وسهولة الوصول إلى الموقعين.</p></div></div>
                     </div>
-                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0561110020" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-question-circle ml-2"></i>للاستفسار الفوري اتصل</a><a href="https://wa.me/966561110020" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>أرسل سؤالك على واتساب</a></div>
+                    <div class="flex gap-3 justify-start mt-6"><a href="tel:0533553620" class="gold-bg text-white px-6 py-3 rounded-lg font-bold"><i class="fas fa-question-circle ml-2"></i>للاستفسار الفوري اتصل</a><a href="https://wa.me/966533553620" class="bg-green-600 text-white px-6 py-3 rounded-lg font-bold"><i class="fab fa-whatsapp ml-2"></i>أرسل سؤالك على واتساب</a></div>
                 </section>
 
                 <!-- Final CTA -->
@@ -973,8 +981,8 @@
                     <p class="text-lg mb-8 opacity-90 max-w-3xl mx-auto">جهّز معلومات عن عدد الغرف وقطع الأثاث وموقع الاستلام والوصول، وحدد إذا كنت تحتاج إلى فك أو تغليف أو إعادة تركيب. تساعد هذه التفاصيل على تحديد حجم العمل والخدمات المطلوبة قبل الاتفاق.</p>
                     <p class="text-lg mb-8 opacity-90 max-w-3xl mx-auto">نقل عفش شقق بجدة من تجهيز الأثاث وتحميله إلى نقله وتنزيله، مع إمكانية الفك والتغليف والتركيب حسب احتياجك.</p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center">
-                        <a href="tel:0561110020" class="bg-white text-blue-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition flex items-center justify-center"><i class="fas fa-phone ml-2"></i>اتصل الآن: 0561110020</a>
-                        <a href="https://wa.me/966561110020" class="bg-green-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition flex items-center justify-center"><i class="fab fa-whatsapp ml-2"></i>واتساب: 0561110020</a>
+                        <a href="tel:0533553620" class="bg-white text-blue-700 px-8 py-4 rounded-xl font-bold text-lg hover:bg-gray-100 transition flex items-center justify-center"><i class="fas fa-phone ml-2"></i>اتصل الآن: 0533553620</a>
+                        <a href="https://wa.me/966533553620" class="bg-green-500 text-white px-8 py-4 rounded-xl font-bold text-lg hover:bg-green-600 transition flex items-center justify-center"><i class="fab fa-whatsapp ml-2"></i>واتساب: 0533553620</a>
                     </div>
                 </section>
             </div>
@@ -983,7 +991,7 @@
 
     <!-- Footer -->
         <div id="site-footer"></div>
-    <script src="/assets/js/load-footer.js"></script>
+    <script src="/assets/js/load-footer.js?v=20261201"></script>
 
     <script>
         window.addEventListener('scroll', function() { const winScroll = document.body.scrollTop || document.documentElement.scrollTop; const height = document.documentElement.scrollHeight - document.documentElement.clientHeight; const scrolled = (winScroll / height) * 100; document.getElementById('progressBar').style.transform = `scaleX(${scrolled / 100})`; });

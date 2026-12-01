@@ -59,7 +59,7 @@
           "@id": "https://almukhtar-moving.com/#organization",
           "name": "شركة المختار لنقل العفش بجدة",
           "url": "https://almukhtar-moving.com/",
-          "telephone": "+966561110020",
+          "telephone": "+966533553620",
           "logo": "https://almukhtar-moving.com/assets/img/logo.webp"
         }
       }
@@ -128,7 +128,7 @@
 
     <!-- Header / Navbar -->
         <div id="site-navbar"></div>
-    <script src="/assets/js/load-navbar.js"></script>
+    <script src="/assets/js/load-navbar.js?v=20261201"></script>
 
     <!-- blog Header Section - Enhanced -->
     <section
@@ -173,7 +173,7 @@
                 <!-- Search Box -->
                 <div class="max-w-xl mx-auto mb-12">
                     <div class="relative">
-                        <input type="text" placeholder="ابحث في مقالات المدونة عن نقل العفش..."
+                        <input type="text" id="blog-search" placeholder="ابحث في مقالات المدونة عن نقل العفش..."
                             class="w-full bg-white/10 backdrop-blur-sm border border-white/20 rounded-xl px-6 py-4 pr-12 text-white placeholder-blue-200 focus:outline-none focus:ring-2 focus:ring-blue-400 focus:border-transparent transition-all">
                         <button
                             class="absolute left-4 top-1/2 transform -translate-y-1/2 text-blue-200 hover:text-white transition-colors">
@@ -184,45 +184,29 @@
 
                 <!-- Categories -->
                 <div class="flex flex-wrap justify-center gap-3 mb-8">
-                    <a href="#"
-                        class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white transition-all duration-300">
-                        جميع المقالات
-                    </a>
-                    <a href="#"
-                        class="bg-white/5 hover:bg-white/15 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2 text-sm font-medium text-blue-100 hover:text-white transition-all duration-300">
-                        <i class="fas fa-tips ml-2"></i> نصائح نقل
-                    </a>
-                    <a href="#"
-                        class="bg-white/5 hover:bg-white/15 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2 text-sm font-medium text-blue-100 hover:text-white transition-all duration-300">
-                        <i class="fas fa-dollar-sign ml-2"></i> أسعار وتكاليف
-                    </a>
-                    <a href="#"
-                        class="bg-white/5 hover:bg-white/15 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2 text-sm font-medium text-blue-100 hover:text-white transition-all duration-300">
-                        <i class="fas fa-tools ml-2"></i> فك وتركيب
-                    </a>
-                    <a href="#"
-                        class="bg-white/5 hover:bg-white/15 backdrop-blur-sm border border-white/10 rounded-full px-4 py-2 text-sm font-medium text-blue-100 hover:text-white transition-all duration-300">
-                        <i class="fas fa-box ml-2"></i> تغليف العفش
-                    </a>
+                    <a href="#housing" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white transition-all duration-300"><i class="fas fa-map-marked-alt ml-2"></i>السكن والانتقال في جدة</a>
+                    <a href="#planning" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white transition-all duration-300"><i class="fas fa-clipboard-list ml-2"></i>تخطيط النقل وتنفيذه</a>
+                    <a href="#packing" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white transition-all duration-300"><i class="fas fa-box-open ml-2"></i>التغليف وحماية الأثاث</a>
+                    <a href="#prices" class="bg-white/10 hover:bg-white/20 backdrop-blur-sm border border-white/20 rounded-full px-5 py-2 text-sm font-medium text-white transition-all duration-300"><i class="fas fa-tags ml-2"></i>الأسعار واختيار شركة النقل</a>
                 </div>
 
                 <!-- Stats -->
                 <div class="grid grid-cols-2  md:grid-cols-4 gap-4 max-w-2xl mx-auto">
                     <div class="bg-[#1e3e9e] backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
-                        <div class="text-2xl font-bold text-white mb-1">+50</div>
-                        <div class="text-blue-200 text-sm">مقالة متخصصة</div>
+                        <div class="text-2xl font-bold text-white mb-1">17</div>
+                        <div class="text-blue-200 text-sm">مقالاً ودليلاً</div>
                     </div>
                     <div class="bg-[#1e3e9e] backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
-                        <div class="text-2xl font-bold text-white mb-1">+10K</div>
-                        <div class="text-blue-200 text-sm">قارئ شهرياً</div>
+                        <div class="text-2xl font-bold text-white mb-1">30</div>
+                        <div class="text-blue-200 text-sm">دليل حي في جدة</div>
                     </div>
                     <div class="bg-[#1e3e9e] backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
                         <div class="text-2xl font-bold text-white mb-1">10+</div>
                         <div class="text-blue-200 text-sm">سنوات خبرة</div>
                     </div>
                     <div class="bg-[#1e3e9e] backdrop-blur-sm rounded-xl p-4 text-center border border-white/10">
-                        <div class="text-2xl font-bold text-white mb-1">100%</div>
-                        <div class="text-blue-200 text-sm">معلومات موثوقة</div>
+                        <div class="text-2xl font-bold text-white mb-1">مجانية</div>
+                        <div class="text-blue-200 text-sm">معاينة قبل التسعير</div>
                     </div>
                 </div>
 
@@ -240,733 +224,195 @@
         </div>
     </section>
 
-    <!-- blog Grid -->
-    <section class="py-20">
+    <!-- blog Grid (static, one card per article) -->
+    <section class="py-16">
         <div class="container mx-auto px-6 sm:px-6 lg:px-12 xl:px-20">
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
-                <!-- Article 1 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-yellow-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-crown text-6xl text-yellow-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 10 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> خدمات النقل</span>
+            <div id="housing" class="blog-group mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">السكن والانتقال في جدة</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="أفضل أحياء جدة للسكن 2026 دليل أحياء جدة للسكن حسب احتياجك: أحياء عائلية هادئة، وأحياء قرب البحر، وأحياء الفلل والكمباوندات، وأحياء قريبة من المطار والجامعات، مع ما يحتاجه…">
+                        <a href="/blog/best-neighborhoods-in-jeddah/" class="h-40 bg-gradient-to-br from-emerald-600 via-teal-700 to-cyan-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-map-marked-alt text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/best-neighborhoods-in-jeddah/" class="hover:text-blue-700">أفضل أحياء جدة للسكن 2026</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل أحياء جدة للسكن حسب احتياجك: أحياء عائلية هادئة، وأحياء قرب البحر، وأحياء الفلل والكمباوندات، وأحياء قريبة من المطار والجامعات، مع ما يحتاجه…</p>
+                            <a href="/blog/best-neighborhoods-in-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
                         </div>
-                        <h3 class="text-2xl font-bold mb-4">أفضل شركة نقل عفش بجدة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">تعرف على المعايير التي تجعل شركة المختار هي الخيار
-                            الأول والأنسب لنقل الأثاث في مدينة جدة بأسعار منافسة وجودة عالمية...</p>
-                        <a href="./best-moving-company-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i
-                                class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-
-                <!-- Article 2 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-700 via-indigo-700 to-sky-800 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-sky-400/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-box-open text-6xl text-sky-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 8 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> خدمات نقل العفش</span>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="الانتقال إلى جدة من مدينة أخرى تنتقل إلى جدة للعمل أو الدراسة؟ دليل عملي لاختيار الحي، وتنسيق نقل العفش من مدينتك، وتجهيز الأثاث لرطوبة جدة، والتخزين المؤقت، ومهام الأسبوع الأول.">
+                        <a href="/blog/moving-to-jeddah-guide/" class="h-40 bg-gradient-to-br from-emerald-600 via-teal-700 to-cyan-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-map-marked-alt text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/moving-to-jeddah-guide/" class="hover:text-blue-700">الانتقال إلى جدة من مدينة أخرى</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">تنتقل إلى جدة للعمل أو الدراسة؟ دليل عملي لاختيار الحي، وتنسيق نقل العفش من مدينتك، وتجهيز الأثاث لرطوبة جدة، والتخزين المؤقت، ومهام الأسبوع الأول.</p>
+                            <a href="/blog/moving-to-jeddah-guide/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
                         </div>
-
-                        <h3 class="text-2xl font-bold mb-4">أفضل طرق تغليف العفش بجدة لحماية الأثاث أثناء النقل</h3>
-
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            يعتبر تغليف العفش بجدة من أهم الخطوات الأساسية للحفاظ على سلامة الأثاث أثناء عملية النقل،
-                        </p>
-
-                        <a href="./furniture-packing/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-
-                <!-- Article 3 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-purple-400/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-truck-moving text-6xl text-purple-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 5 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> خدمات نقل الأثاث</span>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="ترتيب المنزل الجديد بعد نقل العفش خطوات ترتيب المنزل بعد نقل العفش: ماذا تجهز قبل وصول الأثاث، وترتيب التنزيل، وصندوق الليلة الأولى، وتركيب غرف النوم والمطبخ، وتشغيل الأجهزة بأمان.">
+                        <a href="/blog/arranging-new-home-after-moving/" class="h-40 bg-gradient-to-br from-emerald-600 via-teal-700 to-cyan-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-map-marked-alt text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/arranging-new-home-after-moving/" class="hover:text-blue-700">ترتيب المنزل الجديد بعد نقل العفش</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">خطوات ترتيب المنزل بعد نقل العفش: ماذا تجهز قبل وصول الأثاث، وترتيب التنزيل، وصندوق الليلة الأولى، وتركيب غرف النوم والمطبخ، وتشغيل الأجهزة بأمان.</p>
+                            <a href="/blog/arranging-new-home-after-moving/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
                         </div>
-                        <h3 class="text-2xl font-bold mb-4">أفضل شركة نقل أثاث بجدة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            نقدم خدمات نقل الأثاث داخل جدة بأعلى مستوى من الأمان والدقة، مع فك وتركيب وتغليف احترافي
-                            لجميع أنواع الأثاث باستخدام سيارات مجهزة وفريق عمل متخصص لضمان وصول العفش بدون أي تلفيات
-                            وبأسعار تنافسية في جميع أحياء جدة.
-                        </p>
-                        <a href="/blog/best-moving-company-jeddah/" class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Article 5 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-
-                    <div class="h-56 bg-gradient-to-br from-blue-800 via-sky-700 to-indigo-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-blue-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-house-chimney-window text-6xl text-blue-100 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 20 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش المنازل بجدة</span>
-                        </div>
-
-                        <h3 class="text-2xl font-bold mb-4">
-                            نقل عفش المنازل بجدة بأمان واحترافية عالية
-                        </h3>
-
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            نقدم خدمات نقل عفش المنازل بجدة باستخدام أحدث وسائل التغليف والفك والتركيب لضمان سلامة
-                            الأثاث أثناء النقل.
-                            نعتمد على فريق عمل مدرب وسيارات مجهزة لنقل العفش دون أي خدوش أو تلفيات داخل جميع أحياء جدة
-                            وبأسعار مناسبة
-                            تناسب جميع العملاء.
-                        </p>
-
-                        <a href="/household-furniture-moving-in-jeddah/"  class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-                <!-- Article 6 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-
-                    <div class="h-56 bg-gradient-to-br from-emerald-700 via-teal-700 to-emerald-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-teal-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-calculator text-6xl text-emerald-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-
-                    <!-- Content -->
-                    <div class="p-8">
-                        <!-- Meta -->
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4">
-                                <i class="far fa-calendar-alt ml-1"></i> دليل إرشادي
-                            </span>
-                            <span>
-                                <i class="far fa-folder ml-1"></i> أسعار نقل العفش
-                            </span>
-                        </div>
-
-                        <!-- Title -->
-                        <h3 class="text-2xl font-bold mb-4">
-                            أسعار نقل العفش في جدة – دليل تكلفة نقل الأثاث
-                        </h3>
-
-                        <!-- Description -->
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تعرّف على <strong>أسعار نقل العفش في جدة</strong> والعوامل التي تحدد تكلفة نقل الأثاث،
-                            مع توضيح أسعار نقل الشقق والفلل، الفك والتركيب، وتغليف العفش.
-                            دليل شامل يساعدك على اختيار الخدمة المناسبة والحصول على تسعير عادل
-                            داخل جميع أحياء جدة.
-                        </p>
-
-                        <!-- CTA -->
-                        <a href="./furniture-moving-prices-in-Jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            عرض تفاصيل الأسعار <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article 7 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-slate-700 via-gray-800 to-slate-950 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-orange-400/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-screwdriver-wrench text-6xl text-orange-300 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 5 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> فك وتركيب الأثاث بجدة</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">فك وتركيب الأثاث بجدة بخبرة واحترافية عالية</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            إذا كنت تبحث عن أفضل خدمات فك وتركيب الأثاث بجدة، فإن شركة المختار لنقل العفش تقدم لك حلولًا
-                            متكاملة تشمل فك الأثاث بعناية، وتغليفه بشكل آمن، ثم إعادة تركيبه في المكان الجديد دون أي
-                            خدوش أو تلفيات. نعتمد على فنيين متخصصين وأدوات حديثة لضمان تنفيذ الخدمة بسرعة ودقة في جميع
-                            أحياء جدة.
-                        </p>
-                        <a href="/blog/najjar-fak-tarkeeb-afsh-jeddah/"  class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-
-                <!-- Article 7 -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-900 via-indigo-900 to-slate-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-blue-400/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-building text-6xl text-blue-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 1 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل مكاتب وشركات في جدة</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نقل مكاتب وشركات في جدة باحترافية ودون تعطيل العمل</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            إذا كنت تبحث عن خدمة نقل مكاتب وشركات في جدة بأعلى درجات الدقة والتنظيم، فإن فريقنا يوفر
-                            حلولًا متكاملة تشمل فك الأثاث الإداري، تغليف الأجهزة الإلكترونية والسيرفرات بعناية، نقل
-                            الملفات والمستندات بأمان، ثم إعادة التركيب بسرعة لضمان استمرار العمل دون توقف. نعتمد على
-                            فنيين متخصصين وخطة نقل منظمة تناسب طبيعة كل شركة في جميع أحياء جدة.
-                        </p>
-                        <a href="/office-and-company-relocation-in-jeddah/"  class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-
-                <!-- Article: دينا نقل عفش جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-amber-600 via-orange-600 to-amber-800 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-yellow-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-truck-ramp-box text-6xl text-amber-100 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 1 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> دينا نقل عفش جدة</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">دينا نقل عفش جدة – أفضل خدمة نقل سريعة ورخيصة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            إذا كنت تبحث عن دينا نقل عفش في جدة بأسعار مناسبة وخدمة سريعة، نوفر لك أفضل حلول نقل الأثاث
-                            داخل جميع أحياء جدة باستخدام سيارات دينا مجهزة لنقل العفش بأمان. تشمل الخدمة تحميل وتنزيل
-                            الأثاث بعناية، مع إمكانية توفير عمالة مدربة للفك والتركيب والتغليف الكامل لحماية العفش من
-                            الخدوش أو الكسر. نتميز بالسرعة في التنفيذ والالتزام بالمواعيد لتوفير تجربة نقل مريحة وآمنة
-                            تناسب احتياجاتك.
-                        </p>
-                        <a href="/furniture-moving-truck-jeddah/"  class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-
-                <!-- Article: نقل عفش رخيص بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-teal-600 via-emerald-700 to-green-800 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-emerald-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-hand-holding-dollar text-6xl text-teal-100 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 1 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش جدة</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نقل عفش رخيص بجدة – أفضل الأسعار مع جودة عالية</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            هل تبحث عن نقل عفش رخيص بجدة بدون التنازل عن الجودة؟ نحن نقدم لك أفضل خدمات نقل الأثاث
-                            بأسعار تنافسية تناسب الجميع، مع الاعتماد على فريق عمل مدرب وسيارات مجهزة لنقل العفش بأمان
-                            تام. تشمل الخدمة فك وتركيب الأثاث، التغليف الاحترافي لحمايته من الخدوش أو الكسر، بالإضافة
-                            إلى سرعة في التنفيذ والالتزام بالمواعيد. نغطي جميع أحياء جدة ونوفر لك تجربة نقل مريحة وآمنة
-                            بأقل التكاليف.
-                        </p>
-                        <a href="/blog/cheapest-furniture-moving-company-in-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: كم تكلفة نقل العفش في جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-sky-700 via-blue-800 to-indigo-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-sky-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-comments-dollar text-6xl text-sky-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 8 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> أسعار نقل العفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">كم تكلفة نقل العفش في جدة؟ الأسعار بالتفصيل</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تختلف تكلفة نقل العفش في جدة حسب عدة عوامل مثل حجم الأثاث، المسافة، عدد العمال، وخدمات
-                            إضافية مثل الفك والتركيب والتغليف. تبدأ الأسعار عادة من مبالغ بسيطة للشقق الصغيرة وتزيد مع
-                            حجم العمل والخدمات المطلوبة. للحصول على أفضل سعر، يُنصح بطلب عرض سعر مسبق ومقارنة أكثر من
-                            شركة لضمان جودة الخدمة مقابل التكلفة.
-                        </p>
-                        <a href="/blog/furniture-moving-prices-in-Jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: كيف تختار شركة نقل عفش في جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-indigo-800 via-blue-900 to-slate-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-indigo-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-clipboard-check text-6xl text-indigo-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 5 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نصائح نقل العفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">كيف تختار شركة نقل عفش في جدة؟ دليل شامل قبل التعاقد</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            اختيار شركة نقل عفش في جدة يحتاج إلى دقة لضمان سلامة الأثاث وتجنب المشاكل. تأكد من خبرة
-                            الشركة وتقييمات العملاء، وتحقق من وجود خدمات الفك والتركيب والتغليف. من المهم أيضًا مقارنة
-                            الأسعار وعدم الاعتماد على الأرخص فقط، بل اختيار الأفضل من حيث الجودة والالتزام بالمواعيد.
-                            الشركة المحترفة توفر عمالة مدربة وسيارات مجهزة لضمان نقل آمن وسريع.
-                        </p>
-                        <a href="./how-to-choose-a-furniture-moving-company-in-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: نقل الأثاث بدون إتلاف -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-700 via-emerald-800 to-teal-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-emerald-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-shield-halved text-6xl text-emerald-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 12 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل آمن</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نقل الأثاث بدون إتلاف في جدة: طرق احترافية لحماية عفشك</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            نقل الأثاث بدون إتلاف يتطلب خبرة واستخدام مواد تغليف عالية الجودة مع عمالة مدربة. لضمان
-                            حماية العفش من الخدوش أو الكسر، يتم تغليف القطع الحساسة بالبلاستيك المقوى والبطاطين المخصصة،
-                            مع استخدام سيارات مجهزة وأنظمة تثبيت داخل الشاحنة. كما أن الفك والتركيب بطريقة احترافية يقلل
-                            من أي تلف محتمل أثناء النقل.
-                        </p>
-                        <a href="./furniture-moving-without-damage/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: ارخص شركة نقل عفش في جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-orange-600 via-amber-600 to-yellow-700 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-yellow-200/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-piggy-bank text-6xl text-amber-100 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 12 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش رخيص</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">أرخص شركة نقل عفش في جدة بأسعار اقتصادية وخدمة احترافية</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            إذا كنت تبحث عن أرخص شركة نقل عفش في جدة بدون التأثير على جودة الخدمة، فهناك شركات تقدم
-                            حلولًا متكاملة بأسعار مناسبة لجميع العملاء. تشمل الخدمة فك وتركيب الأثاث، وتغليف احترافي
-                            باستخدام مواد قوية لحماية العفش من الخدوش أو الكسر أثناء النقل، بالإضافة إلى استخدام سيارات
-                            مجهزة لنقل الأثاث بأمان داخل جميع أحياء جدة. اختيار شركة نقل عفش رخيصة وموثوقة يضمن لك توفير
-                            التكاليف مع الحفاظ على سلامة ممتلكاتك وسرعة التنفيذ.
-                        </p>
-                        <a href="./cheapest-furniture-moving-company-in-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Article: كيف تحافظ على الأثاث أثناء النقل -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-indigo-700 via-cyan-800 to-blue-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-cyan-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-couch text-6xl text-cyan-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 12 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">كيف تحافظ على الأثاث أثناء النقل بدون خدوش أو تلف؟</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            الحفاظ على الأثاث أثناء النقل يتطلب تخطيطًا دقيقًا واستخدام طرق تغليف احترافية تضمن حماية
-                            العفش من الخدوش أو الكسر. تبدأ العملية بفك الأثاث الكبير وتنظيفه جيدًا، ثم تغليفه باستخدام
-                            مواد قوية مثل البلاستيك المطاطي والفقاعات الهوائية والبطانيات السميكة لحمايته من الصدمات.
-                            كما يجب ترتيب العفش داخل سيارة النقل بطريقة منظمة مع تثبيته جيدًا لتجنب الحركة أثناء السير.
-                            اختيار عمالة مدربة أو شركة نقل محترفة يساعد بشكل كبير في تقليل المخاطر وضمان وصول الأثاث
-                            بحالة ممتازة دون أي تلف.
-                        </p>
-                        <a href="./protect-the-furniture-during-transport/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: أفضل طريقة لنقل الأجهزة الكهربائية -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-cyan-700 via-blue-800 to-indigo-950 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-cyan-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-plug text-6xl text-cyan-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 12 يناير 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">أفضل طريقة لنقل الأجهزة الكهربائية بدون تلف أو أعطال</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            نقل الأجهزة الكهربائية يحتاج إلى عناية خاصة لضمان سلامتها أثناء الانتقال، حيث يُنصح أولاً
-                            بفصل الأجهزة عن الكهرباء قبل النقل بوقت كافٍ وتنظيفها جيدًا وتجفيفها بالكامل. بعد ذلك يتم
-                            تغليف كل جهاز باستخدام الكراتين الأصلية أو مواد حماية قوية مثل الفقاعات الهوائية والبطانيات
-                            السميكة لتجنب الصدمات والخدوش. كما يجب تثبيت الأجهزة داخل سيارة النقل بطريقة مستقرة ومنظمة،
-                            مع تجنب وضع الأوزان فوقها. الاعتماد على شركة نقل محترفة يضمن التعامل الصحيح مع الثلاجات
-                            والغسالات والأفران والتلفزيونات لتصل إلى الموقع الجديد بحالة ممتازة دون أي أضرار.
-                        </p>
-                        <a href="/blog/moving-electrical-appliances-in-jeddah/"  class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-
-
-                <!-- Article: ما المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية وخارجها -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-violet-700 via-purple-800 to-indigo-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-violet-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-cubes text-6xl text-violet-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 25 أبريل 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل عفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">ما المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية
-                            وخارجها؟</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تعتمد شركات نقل العفش المحترفة على مجموعة من المواد المخصصة لحماية الأثاث أثناء النقل داخل
-                            السعودية أو عند الشحن الخارجي. من أهم هذه المواد البلاستيك المطاطي لحماية الزجاج والأسطح
-                            الحساسة، البطانيات السميكة لحماية الخشب من الخدوش، الكراتين المقواة لتعبئة الأدوات المنزلية،
-                            وأشرطة التثبيت لمنع الحركة أثناء النقل. كما تُستخدم أغطية الزوايا لحماية الطاولات والخزائن،
-                            والصناديق الخشبية عند شحن القطع الثمينة أو القابلة للكسر خارج المملكة. ويساعد اختيار مواد
-                            تغليف عالية الجودة على ضمان وصول الأثاث بحالة ممتازة دون تلف أو خسائر.
-                        </p>
-                        <a href="./materials-used-in-furniture-packaging/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: تخزين الأثاث في جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-stone-700 via-gray-800 to-zinc-950 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-stone-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-warehouse text-6xl text-stone-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 25 أبريل 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> تخزين عفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">أفضل خدمات تخزين الأثاث في جدة بأسعار مناسبة وحماية كاملة
-                        </h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تُعد خدمات تخزين الأثاث في جدة من الحلول المثالية للأفراد والشركات الذين يحتاجون إلى حفظ
-                            ممتلكاتهم لفترات قصيرة أو طويلة. تعتمد شركات التخزين المحترفة على مستودعات مجهزة بالكامل
-                            لحماية الأثاث من الرطوبة والحرارة والغبار، مع توفير أنظمة أمان متقدمة وكاميرات مراقبة تعمل
-                            على مدار الساعة. كما يتم استخدام مواد تغليف عالية الجودة قبل التخزين لضمان الحفاظ على حالة
-                            الأثاث دون خدوش أو تلف. وتوفر هذه الخدمة مرونة كبيرة في مدة التخزين، مع إمكانية استرجاع
-                            الأثاث في أي وقت بسهولة وأمان.
-                        </p>
-                        <a href="/furniture-storage-warehouses-in-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: اختيار شركة تغليف ونقل أثاث في جدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-800 via-indigo-900 to-slate-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-sky-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-user-shield text-6xl text-sky-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل وتغليف الأثاث</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">كيفية اختيار شركة تغليف ونقل أثاث في جدة بخدمة آمنة
-                            واحترافية</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            اختيار شركة تغليف ونقل أثاث في جدة يتطلب التأكد من خبرة الشركة وجودة الخدمات التي تقدمها
-                            لضمان سلامة العفش أثناء النقل. احرص على اختيار شركة توفر مواد تغليف عالية الجودة لحماية
-                            الأثاث من الخدوش والكسر، بالإضافة إلى فريق عمل مدرب على فك وتركيب الأثاث بطريقة احترافية.
-                            كما يُفضل التأكد من توفر سيارات نقل مجهزة وأنظمة أمان تضمن تثبيت العفش أثناء النقل. ولا تنسَ
-                            مقارنة الأسعار وقراءة تقييمات العملاء لاختيار أفضل شركة تقدم خدمة موثوقة بأسعار مناسبة.
-                        </p>
-                        <a href="/blog/how-to-choose-a-furniture-moving-company-in-jeddah/" class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i></a>
-                    </div>
-                </article>
-                <!-- Article: مقارنة بين شركات نقل الأثاث في الرياض وجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-700 via-indigo-800 to-purple-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-indigo-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-scale-balanced text-6xl text-blue-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل الأثاث والخدمات المنزلية</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">مقارنة بين شركات نقل الأثاث في الرياض وجدة من حيث الجودة
-                            والأسعار</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تختلف شركات نقل الأثاث في الرياض وجدة من حيث مستوى الخدمات والأسعار والتقنيات المستخدمة في
-                            عمليات النقل والتغليف، لذلك يبحث الكثير من العملاء عن أفضل الخيارات التي توفر الجودة والسعر
-                            المناسب في نفس الوقت. تتميز شركات نقل العفش في الرياض بتوفير سيارات مجهزة وأوناش حديثة تناسب
-                            الأبراج والعمائر المرتفعة، بينما تشتهر شركات جدة بسرعة تنفيذ خدمات النقل بفضل انتشار فرق
-                            العمل داخل مختلف الأحياء. كما تعتمد الشركات المحترفة في المدينتين على مواد تغليف قوية لحماية
-                            الأثاث من الخدوش والكسر، بالإضافة إلى خدمات فك وتركيب غرف النوم والمطابخ والمكيفات باحترافية
-                            عالية. وتساعد مقارنة تقييمات العملاء والأسعار والخدمات الإضافية مثل التخزين والتنظيف على
-                            اختيار الشركة المناسبة التي تلبي احتياجات النقل بأمان وسرعة وبتكلفة مناسبة.
-                        </p>
-                        <a href="./comparison-between-furniture-moving-companies/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Article: نجار فك وتركيب العفش بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-amber-800 via-orange-900 to-stone-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-amber-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-hammer text-6xl text-amber-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> فك وتركيب الأثاث</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نجار فك وتركيب العفش بجدة بأفضل الأسعار والخبرة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            يوفر نجار فك وتركيب العفش بجدة خدمات احترافية لفك جميع أنواع الأثاث المنزلي والمكتبي
-                            باستخدام أدوات حديثة تحافظ على سلامة القطع أثناء النقل والتركيب. تشمل الخدمة فك وتركيب غرف
-                            النوم، المطابخ، الدواليب، الطاولات، والمكيفات مع إعادة التركيب بدقة عالية على أيدي فنيين
-                            متخصصين يمتلكون خبرة كبيرة في التعامل مع مختلف أنواع الأثاث الحديث والكلاسيكي. كما يتم
-                            استخدام أفضل وسائل التغليف لحماية العفش من الخدوش أو التلف أثناء عملية النقل، بالإضافة إلى
-                            الالتزام بالمواعيد وتقديم أسعار مناسبة تناسب جميع العملاء داخل جدة. وتساعد خدمات النجار
-                            المحترف في تسهيل عملية نقل العفش بسرعة وأمان مع ضمان جودة التركيب وثبات الأثاث بعد الانتهاء
-                            من العمل.
-                        </p>
-                        <a href="./najjar-fak-tarkeeb-afsh-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: أفضل وقت لنقل العفش بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-sky-600 via-blue-700 to-indigo-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-sky-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-clock text-6xl text-sky-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نصائح نقل العفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">أفضل وقت لنقل العفش بجدة لتوفير الوقت والجهد</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            اختيار الوقت المناسب لنقل العفش في جدة يلعب دورًا مهمًا في نجاح عملية النقل وتقليل التكاليف
-                            والمجهود. يُفضل تنفيذ النقل خلال ساعات الصباح الباكر أو في المساء خاصة خلال فصل الصيف لتجنب
-                            ارتفاع درجات الحرارة وتأثيرها على العمالة والأثاث. كما يُنصح بتجنب أوقات الذروة والازدحام
-                            المروري لضمان وصول سيارات النقل بسرعة وأمان. ويعتبر منتصف الأسبوع من أفضل الأوقات لنقل العفش
-                            مقارنة بعطلات نهاية الأسبوع التي تشهد طلبًا مرتفعًا على خدمات النقل. التخطيط المسبق واختيار
-                            الموعد المناسب يساعدان في إنجاز عملية النقل بسهولة أكبر مع الحفاظ على سلامة الأثاث وتجنب أي
-                            تأخير غير متوقع.
-                        </p>
-                        <a href="./the-best-time-to-move-furniture/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-
-                <!-- Article: نجار فك وتركيب العفش بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-amber-800 via-yellow-900 to-amber-950 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-amber-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-toolbox text-6xl text-amber-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> فك وتركيب الأثاث</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نجار فك وتركيب العفش بجدة بأفضل الأسعار والخبرة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            يوفر نجار فك وتركيب العفش بجدة خدمات احترافية لفك جميع أنواع الأثاث المنزلي والمكتبي
-                            باستخدام أدوات حديثة تحافظ على سلامة القطع أثناء النقل والتركيب. تشمل الخدمة فك وتركيب غرف
-                            النوم، المطابخ، الدواليب، الطاولات، والمكيفات مع إعادة التركيب بدقة عالية على أيدي فنيين
-                            متخصصين يمتلكون خبرة كبيرة في التعامل مع مختلف أنواع الأثاث الحديث والكلاسيكي. كما يتم
-                            استخدام أفضل وسائل التغليف لحماية العفش من الخدوش أو التلف أثناء عملية النقل، بالإضافة إلى
-                            الالتزام بالمواعيد وتقديم أسعار مناسبة تناسب جميع العملاء داخل جدة. وتساعد خدمات النجار
-                            المحترف في تسهيل عملية نقل العفش بسرعة وأمان مع ضمان جودة التركيب وثبات الأثاث بعد الانتهاء
-                            من العمل.
-                        </p>
-                        <a href="./najjar-fak-tarkeeb-afsh-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: كيفية تغليف الزجاج والمرايات أثناء النقل -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-teal-700 via-cyan-800 to-blue-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-cyan-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-gem text-6xl text-cyan-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> تغليف العفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">كيفية تغليف الزجاج والمرايات أثناء النقل بطريقة آمنة</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            يعد تغليف الزجاج والمرايات من أهم الخطوات التي تساعد على حماية القطع القابلة للكسر أثناء نقل
-                            العفش. ويتم ذلك باستخدام مواد تغليف عالية الجودة مثل ورق الفقاعات والكرتون المقوى والأشرطة
-                            اللاصقة المخصصة لتثبيت الطبقات الواقية بشكل محكم. كما يفضل وضع علامات توضيحية على الصناديق
-                            التي تحتوي على الزجاج والمرايات لتسهيل التعامل معها أثناء التحميل والتنزيل. ويساهم التغليف
-                            الاحترافي في تقليل احتمالية تعرض المرايات والألواح الزجاجية للخدوش أو الكسر، خاصة عند النقل
-                            لمسافات طويلة أو بين الأدوار المرتفعة. لذلك ينصح بالاعتماد على طرق تغليف صحيحة تضمن وصول
-                            جميع القطع الزجاجية بأمان والمحافظة على قيمتها وجودتها حتى بعد الانتهاء من عملية النقل.
-                        </p>
-                        <a href="./glass-and-mirror-coating/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-
-                <!-- Article: نقل الأجهزة الكهربائية بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-blue-700 via-indigo-800 to-slate-900 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-blue-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-tv text-6xl text-blue-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> نقل العفش</span>
-                        </div>
-                        <h3 class="text-2xl font-bold mb-4">نقل الأجهزة الكهربائية بجدة بأعلى درجات الأمان</h3>
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            تعتبر عملية نقل الأجهزة الكهربائية من المهام التي تحتاج إلى عناية خاصة وخبرة كبيرة للحفاظ
-                            على سلامة الأجهزة أثناء النقل. وتشمل الخدمة فك وتجهيز الثلاجات والغسالات والأفران والشاشات
-                            والمكيفات والأجهزة المنزلية المختلفة، مع استخدام أفضل مواد التغليف والحماية لتجنب الصدمات
-                            والخدوش أثناء التحميل والتنزيل. كما يتم نقل الأجهزة بواسطة سيارات مجهزة ومبطنة من الداخل
-                            لضمان ثباتها طوال الرحلة. ويساعد النقل الاحترافي على حماية المكونات الداخلية الحساسة للأجهزة
-                            الكهربائية، مما يضمن وصولها إلى الموقع الجديد بحالة ممتازة وجاهزة للاستخدام دون أي أضرار أو
-                            أعطال ناتجة عن النقل.
-                        </p>
-                        <a href="./moving-electrical-appliances-in-jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
-                <!-- Article: كم سعر نقل العفش بجدة -->
-                <article
-                    class="bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 group">
-                    <div class="h-56 bg-gradient-to-br from-emerald-800 via-teal-800 to-green-950 flex items-center justify-center relative overflow-hidden group-hover:scale-105 transition-all duration-500">
-                        <div class="absolute -top-10 -right-10 w-32 h-32 bg-white/10 rounded-full blur-xl"></div>
-                        <div class="absolute -bottom-10 -left-10 w-32 h-32 bg-emerald-300/20 rounded-full blur-xl"></div>
-                        <i class="fas fa-money-bill-wave text-6xl text-emerald-200 drop-shadow-lg transform group-hover:scale-110 transition-transform duration-300"></i>
-                    </div>
-
-                    <div class="p-8">
-                        <div class="flex items-center text-sm text-gray-500 mb-4">
-                            <span class="ml-4"><i class="far fa-calendar-alt ml-1"></i> 2026</span>
-                            <span><i class="far fa-folder ml-1"></i> أسعار نقل العفش</span>
-                        </div>
-
-                        <h3 class="text-2xl font-bold mb-4">
-                            كم سعر نقل العفش بجدة؟ تعرف على متوسط الأسعار
-                        </h3>
-
-                        <p class="text-gray-600 mb-6 leading-relaxed">
-                            يختلف سعر نقل العفش في جدة حسب عدة عوامل، منها حجم الأثاث، وعدد الغرف، والمسافة بين
-                            الموقعين، والطابق، والحاجة إلى خدمات إضافية مثل الفك والتركيب والتغليف. وتحرص شركات نقل الأثاث المحترفة على تقديم أسعار تنافسية مع توفير عمالة مدربة وسيارات
-                            مجهزة لضمان نقل جميع المقتنيات بأمان تام. لذلك يُنصح بطلب معاينة أو عرض سعر قبل بدء عملية
-                            النقل للحصول على أفضل خدمة بأفضل تكلفة تناسب احتياجاتك.
-                        </p>
-
-                        <a href="/blog/furniture-moving-prices-in-Jeddah/"
-                            class="text-blue-600 font-bold flex items-center hover:gap-2 transition-all">
-                            قراءة المزيد
-                            <i class="fas fa-chevron-left mr-2 text-sm"></i>
-                        </a>
-                    </div>
-                </article>
+                    </article>
+                </div>
             </div>
+            <div id="planning" class="blog-group mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">تخطيط النقل وتنفيذه</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="خطوات نقل العفش مع شركة المختار دليل كامل لخطوات نقل العفش مع شركة المختار في جدة. تعرف على مراحل الفك والتغليف والنقل والتركيب، ونصائح لانتقال سلس وآمن مع أفضل شركة نقل عفش بجدة.">
+                        <a href="/blog/steps-for-moving-furniture/" class="h-40 bg-gradient-to-br from-blue-700 via-indigo-700 to-sky-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-clipboard-list text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/steps-for-moving-furniture/" class="hover:text-blue-700">خطوات نقل العفش مع شركة المختار</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل كامل لخطوات نقل العفش مع شركة المختار في جدة. تعرف على مراحل الفك والتغليف والنقل والتركيب، ونصائح لانتقال سلس وآمن مع أفضل شركة نقل عفش بجدة.</p>
+                            <a href="/blog/steps-for-moving-furniture/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="نصائح نقل العفش بجدة دليل شامل بأفضل نصائح نقل العفش بجدة، طرق التغليف الاحترافية، اختيار شركات النقل، وتجنب تلف الأثاث أثناء النقل.">
+                        <a href="/blog/moving-furniture-tips-jeddah/" class="h-40 bg-gradient-to-br from-blue-700 via-indigo-700 to-sky-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-clipboard-list text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/moving-furniture-tips-jeddah/" class="hover:text-blue-700">نصائح نقل العفش بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل شامل بأفضل نصائح نقل العفش بجدة، طرق التغليف الاحترافية، اختيار شركات النقل، وتجنب تلف الأثاث أثناء النقل.</p>
+                            <a href="/blog/moving-furniture-tips-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="أفضل وقت لنقل العفش بجدة تعرف على أفضل وقت لنقل العفش بجدة حسب الموسم واليوم والساعة. دليل شامل لاختيار التوقيت المثالي لنقل الأثاث لتوفير المال والجهد مع شركة المختار.">
+                        <a href="/blog/the-best-time-to-move-furniture/" class="h-40 bg-gradient-to-br from-blue-700 via-indigo-700 to-sky-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-clipboard-list text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/the-best-time-to-move-furniture/" class="hover:text-blue-700">أفضل وقت لنقل العفش بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">تعرف على أفضل وقت لنقل العفش بجدة حسب الموسم واليوم والساعة. دليل شامل لاختيار التوقيت المثالي لنقل الأثاث لتوفير المال والجهد مع شركة المختار.</p>
+                            <a href="/blog/the-best-time-to-move-furniture/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="نجار فك وتركيب عفش بجدة أفضل نجار فك وتركيب عفش بجدة متخصص في فك وتركيب غرف النوم والمطابخ والدواليب والمكاتب وأثاث ايكيا باحترافية عالية وأسعار رخيصة مع خدمة سريعة داخل…">
+                        <a href="/blog/najjar-fak-tarkeeb-afsh-jeddah/" class="h-40 bg-gradient-to-br from-blue-700 via-indigo-700 to-sky-800 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-clipboard-list text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/najjar-fak-tarkeeb-afsh-jeddah/" class="hover:text-blue-700">نجار فك وتركيب عفش بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">أفضل نجار فك وتركيب عفش بجدة متخصص في فك وتركيب غرف النوم والمطابخ والدواليب والمكاتب وأثاث ايكيا باحترافية عالية وأسعار رخيصة مع خدمة سريعة داخل…</p>
+                            <a href="/blog/najjar-fak-tarkeeb-afsh-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div id="packing" class="blog-group mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">التغليف وحماية الأثاث</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="تغليف العفش بجدة خدمة تغليف العفش بجدة باستخدام أفضل مواد التغليف لحماية الأثاث والخشب والزجاج والأجهزة والكنب. تعرف على طرق التغليف والتكلفة واطلب الخدمة.">
+                        <a href="/blog/furniture-packing/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/furniture-packing/" class="hover:text-blue-700">تغليف العفش بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">خدمة تغليف العفش بجدة باستخدام أفضل مواد التغليف لحماية الأثاث والخشب والزجاج والأجهزة والكنب. تعرف على طرق التغليف والتكلفة واطلب الخدمة.</p>
+                            <a href="/blog/furniture-packing/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية وخارجها دليل شامل يوضح أهم المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية وخارجها، بما فيها الفقاعات الهوائية، الفوم، الكرتون المقوى، الاسترتش،…">
+                        <a href="/blog/materials-used-in-furniture-packaging/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/materials-used-in-furniture-packaging/" class="hover:text-blue-700">المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية وخارجها</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل شامل يوضح أهم المواد المستخدمة في تغليف الأثاث ونقله داخل السعودية وخارجها، بما فيها الفقاعات الهوائية، الفوم، الكرتون المقوى، الاسترتش،…</p>
+                            <a href="/blog/materials-used-in-furniture-packaging/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="كيفية تغليف الزجاج والمرايا أثناء النقل دليل كامل لطرق تغليف الزجاج والمرايا والزجاجيات أثناء النقل. تعرف على أفضل مواد التغليف وخطوات الحماية لضمان وصول زجاجك سليماً 100%.">
+                        <a href="/blog/glass-and-mirror-coating/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/glass-and-mirror-coating/" class="hover:text-blue-700">كيفية تغليف الزجاج والمرايا أثناء النقل</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل كامل لطرق تغليف الزجاج والمرايا والزجاجيات أثناء النقل. تعرف على أفضل مواد التغليف وخطوات الحماية لضمان وصول زجاجك سليماً 100%.</p>
+                            <a href="/blog/glass-and-mirror-coating/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="كيف تحافظ على الأثاث أثناء النقل بدون خدوش أو تلف تعرف على أفضل الطرق للحفاظ على الأثاث أثناء النقل مع خطوات احترافية لتغليف ونقل العفش بدون خدوش أو تلف، ونصائح مهمة لتجنب الأخطاء الشائعة. دليل شامل…">
+                        <a href="/blog/protect-the-furniture-during-transport/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/protect-the-furniture-during-transport/" class="hover:text-blue-700">كيف تحافظ على الأثاث أثناء النقل بدون خدوش أو تلف</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">تعرف على أفضل الطرق للحفاظ على الأثاث أثناء النقل مع خطوات احترافية لتغليف ونقل العفش بدون خدوش أو تلف، ونصائح مهمة لتجنب الأخطاء الشائعة. دليل شامل…</p>
+                            <a href="/blog/protect-the-furniture-during-transport/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="نقل الأثاث بدون اتلاف بجدة خدمة نقل الأثاث بدون إتلاف من شركة المختار في جدة. نضمن سلامة عفشك بنسبة 100% باستخدام أحدث تقنيات التغليف والفك والتركيب. اتصل بنا لمعرفة الأسعار.">
+                        <a href="/blog/furniture-moving-without-damage/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/furniture-moving-without-damage/" class="hover:text-blue-700">نقل الأثاث بدون اتلاف بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">خدمة نقل الأثاث بدون إتلاف من شركة المختار في جدة. نضمن سلامة عفشك بنسبة 100% باستخدام أحدث تقنيات التغليف والفك والتركيب. اتصل بنا لمعرفة الأسعار.</p>
+                            <a href="/blog/furniture-moving-without-damage/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="نقل الأجهزة الكهربائية بجدة شركة نقل الأجهزة الكهربائية بجدة تقدم خدمات نقل الثلاجات والغسالات والمكيفات والأجهزة الإلكترونية بأحدث المعدات وأفضل الأسعار. تغليف احترافي وضمان…">
+                        <a href="/blog/moving-electrical-appliances-in-jeddah/" class="h-40 bg-gradient-to-br from-amber-500 via-orange-600 to-yellow-600 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-box-open text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/moving-electrical-appliances-in-jeddah/" class="hover:text-blue-700">نقل الأجهزة الكهربائية بجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">شركة نقل الأجهزة الكهربائية بجدة تقدم خدمات نقل الثلاجات والغسالات والمكيفات والأجهزة الإلكترونية بأحدث المعدات وأفضل الأسعار. تغليف احترافي وضمان…</p>
+                            <a href="/blog/moving-electrical-appliances-in-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <div id="prices" class="blog-group mb-16">
+                <h2 class="text-2xl md:text-3xl font-bold text-gray-900 mb-8">الأسعار واختيار شركة النقل</h2>
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="اسعار نقل العفش بجدة 2026 اسعار نقل العفش بجدة تبدأ من 200 ريال، ويُحدَّد السعر النهائي بعد معاينة مجانية حسب حجم الأثاث والدور والمصعد والمسافة والفك والتغليف. اعرف كيف تُحسب…">
+                        <a href="/blog/furniture-moving-prices-in-Jeddah/" class="h-40 bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-900 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-tags text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/furniture-moving-prices-in-Jeddah/" class="hover:text-blue-700">اسعار نقل العفش بجدة 2026</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">اسعار نقل العفش بجدة تبدأ من 200 ريال، ويُحدَّد السعر النهائي بعد معاينة مجانية حسب حجم الأثاث والدور والمصعد والمسافة والفك والتغليف. اعرف كيف تُحسب…</p>
+                            <a href="/blog/furniture-moving-prices-in-Jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="كيف تجد أرخص شركة نقل عفش بجدة دون التضحية بالجودة؟ دليلك الشامل لمعرفة عوامل تحديد أسعار نقل العفش بجدة وكيف تحصل على أفضل تكلفة اقتصادية بدون التنازل عن أمان وسلامة الأثاث. اتصل: 0533553620.">
+                        <a href="/blog/cheapest-furniture-moving-company-in-jeddah/" class="h-40 bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-900 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-tags text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/cheapest-furniture-moving-company-in-jeddah/" class="hover:text-blue-700">كيف تجد أرخص شركة نقل عفش بجدة دون التضحية بالجودة؟</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليلك الشامل لمعرفة عوامل تحديد أسعار نقل العفش بجدة وكيف تحصل على أفضل تكلفة اقتصادية بدون التنازل عن أمان وسلامة الأثاث. اتصل: 0533553620.</p>
+                            <a href="/blog/cheapest-furniture-moving-company-in-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="كيف تختار شركة نقل عفش بجدة؟ دليل شامل يوضح كيفية اختيار أفضل شركة نقل عفش بجدة، المعايير الأساسية، نصائح لتجنب الاحتيال، وأسئلة يجب طرحها قبل التعاقد.">
+                        <a href="/blog/how-to-choose-a-furniture-moving-company-in-jeddah/" class="h-40 bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-900 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-tags text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/how-to-choose-a-furniture-moving-company-in-jeddah/" class="hover:text-blue-700">كيف تختار شركة نقل عفش بجدة؟</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">دليل شامل يوضح كيفية اختيار أفضل شركة نقل عفش بجدة، المعايير الأساسية، نصائح لتجنب الاحتيال، وأسئلة يجب طرحها قبل التعاقد.</p>
+                            <a href="/blog/how-to-choose-a-furniture-moving-company-in-jeddah/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                    <article class="blog-card bg-white rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition-all duration-300 flex flex-col" data-name="مقارنة بين شركات نقل الأثاث في الرياض وجدة مقارنة شاملة بين شركات نقل الأثاث في الرياض وجدة: تعرف على الفروق في الأسعار، جودة التغليف، الخدمات الإضافية، وأفضل النصائح لاختيار الشركة المناسبة…">
+                        <a href="/blog/comparison-between-furniture-moving-companies/" class="h-40 bg-gradient-to-br from-indigo-700 via-purple-700 to-blue-900 flex items-center justify-center" aria-hidden="true" tabindex="-1"><i class="fas fa-tags text-5xl text-white/80"></i></a>
+                        <div class="p-7 flex-1 flex flex-col">
+                            <h3 class="text-xl font-bold mb-3"><a href="/blog/comparison-between-furniture-moving-companies/" class="hover:text-blue-700">مقارنة بين شركات نقل الأثاث في الرياض وجدة</a></h3>
+                            <p class="text-gray-600 mb-5 leading-relaxed flex-1">مقارنة شاملة بين شركات نقل الأثاث في الرياض وجدة: تعرف على الفروق في الأسعار، جودة التغليف، الخدمات الإضافية، وأفضل النصائح لاختيار الشركة المناسبة…</p>
+                            <a href="/blog/comparison-between-furniture-moving-companies/" class="text-blue-600 font-bold">قراءة المقال <i class="fas fa-chevron-left mr-1 text-sm"></i></a>
+                        </div>
+                    </article>
+                </div>
+            </div>
+            <p id="no-results" class="hidden text-center text-gray-500 text-lg py-10">لم نجد مقالاً بهذا العنوان.</p>
+            <p class="max-w-3xl mx-auto text-center text-gray-700 leading-relaxed">وإذا كنت تبحث عن الخدمة نفسها: <a href="/" class="text-blue-700 font-bold hover:underline">شركة نقل عفش بجدة</a>، و<a href="/furniture-dismantling-and-assembly-in-jeddah/" class="text-blue-700 font-bold hover:underline">فك وتركيب العفش</a>، و<a href="/furniture-storage-warehouses-in-jeddah/" class="text-blue-700 font-bold hover:underline">تخزين العفش</a>، و<a href="/blog/furniture-packing/" class="text-blue-700 font-bold hover:underline">تغليف العفش بجدة</a>.</p>
         </div>
     </section>
 
     <!-- Footer -->
 
         <div id="site-footer"></div>
-    <script src="/assets/js/load-footer.js"></script>
+    <script src="/assets/js/load-footer.js?v=20261201"></script>
 
     <!-- Scripts -->
+    <!-- placeholders: old inline menu code expects these ids; the real menu is built by load-navbar.js -->
+    <div id="mobile-menu" hidden aria-hidden="true"></div><div id="mobile-menu-btn" hidden aria-hidden="true"></div>
     <script>
         window.AOS && AOS.init({ duration: 1000, once: true });
         const mobileMenuBtn = document.getElementById('mobile-menu-btn');
         const mobileMenu = document.getElementById('mobile-menu');
         mobileMenuBtn.addEventListener('click', () => {
             mobileMenu.classList.toggle('hidden');
+        });
+    </script>
+    <script>
+        document.getElementById('blog-search').addEventListener('input', function () {
+            const q = this.value.trim(); let n = 0;
+            document.querySelectorAll('.blog-group').forEach(g => {
+                let k = 0;
+                g.querySelectorAll('.blog-card').forEach(c => { const ok = !q || c.dataset.name.includes(q); c.style.display = ok ? '' : 'none'; if (ok) k++; });
+                g.style.display = k ? '' : 'none'; n += k;
+            });
+            document.getElementById('no-results').classList.toggle('hidden', n > 0);
         });
     </script>
 </body>
