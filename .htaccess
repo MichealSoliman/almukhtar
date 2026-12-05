@@ -109,6 +109,8 @@ Redirect 301 /services/furniture-dismantling-and-assembly/ https://almukhtar-mov
 Redirect 301 /services/furniture-dismantling-and-assembly https://almukhtar-moving.com/furniture-dismantling-and-assembly-in-jeddah/
 Redirect 301 /blog/furniture-dismantling-and-assembly-in-jeddah/ https://almukhtar-moving.com/furniture-dismantling-and-assembly-in-jeddah/
 Redirect 301 /blog/furniture-dismantling-and-assembly-in-jeddah https://almukhtar-moving.com/furniture-dismantling-and-assembly-in-jeddah/
+Redirect 301 /blog/najjar-fak-tarkeeb-afsh-jeddah/ https://almukhtar-moving.com/furniture-dismantling-and-assembly-in-jeddah/
+Redirect 301 /blog/najjar-fak-tarkeeb-afsh-jeddah https://almukhtar-moving.com/furniture-dismantling-and-assembly-in-jeddah/
 
 # المجموعة 4: تخزين العفش - توحيد تحت furniture-storage-warehouses-in-jeddah
 Redirect 301 /blog/furniture-storage-in-jeddah/ https://almukhtar-moving.com/furniture-storage-warehouses-in-jeddah/
@@ -157,23 +159,23 @@ Redirect 301 /areas/jeddah-to-taif https://almukhtar-moving.com/cities/jeddah-to
 # =============================================
 # 🛑 محذوف نهائيًا - 410 Gone (إخبار جوجل بالحذف)
 # =============================================
-# 410 Gone: روابط قديمة بدون بديل مناسب
+# روابط قديمة: لها الآن صفحات بديلة (301)، والونش وحده 410 لأن الخدمة غير مقدمة
 Redirect gone /blog/best-furniture-lifting-crane-in-jeddah/
 Redirect gone /blog/best-furniture-lifting-crane-in-jeddah
-Redirect gone /furniture-moving-in-jeddah/
-Redirect gone /furniture-moving-in-jeddah
-Redirect gone /blog/furniture-moving-trucks-in-jeddah/
-Redirect gone /blog/furniture-moving-trucks-in-jeddah
-Redirect gone /furniture-packing-and-protection/
-Redirect gone /furniture-packing-and-protection
-Redirect gone /blog/choosing-a-furniture-packing-and-moving-company/
-Redirect gone /blog/choosing-a-furniture-packing-and-moving-company
-Redirect gone /blog/the-best-way-to-transport-electrical-appliances/
-Redirect gone /blog/the-best-way-to-transport-electrical-appliances
-Redirect gone /blog/home-furniture-moving-jeddah/
-Redirect gone /blog/home-furniture-moving-jeddah
-Redirect gone /moving-furniture-from-houses-and-villas-in-jeddah/
-Redirect gone /moving-furniture-from-houses-and-villas-in-jeddah
+Redirect 301 /furniture-moving-in-jeddah/ https://almukhtar-moving.com/
+Redirect 301 /furniture-moving-in-jeddah https://almukhtar-moving.com/
+Redirect 301 /blog/furniture-moving-trucks-in-jeddah/ https://almukhtar-moving.com/furniture-moving-truck-jeddah/
+Redirect 301 /blog/furniture-moving-trucks-in-jeddah https://almukhtar-moving.com/furniture-moving-truck-jeddah/
+Redirect 301 /furniture-packing-and-protection/ https://almukhtar-moving.com/blog/furniture-packing/
+Redirect 301 /furniture-packing-and-protection https://almukhtar-moving.com/blog/furniture-packing/
+Redirect 301 /blog/choosing-a-furniture-packing-and-moving-company/ https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
+Redirect 301 /blog/choosing-a-furniture-packing-and-moving-company https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
+Redirect 301 /blog/the-best-way-to-transport-electrical-appliances/ https://almukhtar-moving.com/blog/moving-electrical-appliances-in-jeddah/
+Redirect 301 /blog/the-best-way-to-transport-electrical-appliances https://almukhtar-moving.com/blog/moving-electrical-appliances-in-jeddah/
+Redirect 301 /blog/home-furniture-moving-jeddah/ https://almukhtar-moving.com/household-furniture-moving-in-jeddah/
+Redirect 301 /blog/home-furniture-moving-jeddah https://almukhtar-moving.com/household-furniture-moving-in-jeddah/
+Redirect 301 /moving-furniture-from-houses-and-villas-in-jeddah/ https://almukhtar-moving.com/villa-moving-in-jeddah/
+Redirect 301 /moving-furniture-from-houses-and-villas-in-jeddah https://almukhtar-moving.com/villa-moving-in-jeddah/
 # خدمة الونش غير مقدمة - الصفحة محذوفة نهائياً
 Redirect gone /furniture-lifting-crane-jeddah/
 Redirect gone /furniture-lifting-crane-jeddah
