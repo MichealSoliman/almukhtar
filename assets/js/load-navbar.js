@@ -215,7 +215,6 @@ function injectNavbarStyles() {
     style.textContent = `
         /* Desktop Navigation Links */
         .nav-desktop-list {
-            display: flex !important;
             align-items: center !important;
             gap: 1.5rem !important;
             margin: 0 !important;
