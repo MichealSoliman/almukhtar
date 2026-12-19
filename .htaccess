@@ -2,6 +2,10 @@ Redirect 301 /blog/best-moving-company-jeddah/ https://almukhtar-moving.com/blog
 Redirect 301 /cities/furniture-moving-company-in-jeddah-and-riyadh/ https://almukhtar-moving.com/cities/jeddah-to-riyadh/
 RewriteEngine On
 
+# merged articles (folders still exist, so RewriteRule is needed; Redirect is ignored for existing folders)
+RewriteRule ^blog/cheapest-furniture-moving-company-in-jeddah/?$ https://almukhtar-moving.com/blog/furniture-moving-prices-in-Jeddah/ [R=301,L,NC]
+RewriteRule ^blog/comparison-between-furniture-moving-companies/?$ https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/ [R=301,L,NC]
+
 # ✅ 1️⃣ تحويل إلى https بدون www
 RewriteCond %{HTTPS} off [OR]
 RewriteCond %{HTTP_HOST} ^www\.almukhtar-moving\.com$ [NC]
@@ -121,8 +125,8 @@ Redirect 301 /blog/best-furniture-moving-companies-in-jeddah/ https://almukhtar-
 Redirect 301 /blog/best-furniture-moving-companies-in-jeddah https://almukhtar-moving.com/blog/how-to-choose-a-furniture-moving-company-in-jeddah/
 
 # المجموعة 6: أرخص شركة نقل عفش - توحيد تحت cheapest-furniture-moving-company
-Redirect 301 /blog/cheap-furniture-moving-jeddah/ https://almukhtar-moving.com/blog/cheapest-furniture-moving-company-in-jeddah/
-Redirect 301 /blog/cheap-furniture-moving-jeddah https://almukhtar-moving.com/blog/cheapest-furniture-moving-company-in-jeddah/
+Redirect 301 /blog/cheap-furniture-moving-jeddah/ https://almukhtar-moving.com/blog/furniture-moving-prices-in-Jeddah/
+Redirect 301 /blog/cheap-furniture-moving-jeddah https://almukhtar-moving.com/blog/furniture-moving-prices-in-Jeddah/
 
 # المجموعة 7: أسعار نقل العفش - توحيد تحت furniture-moving-prices-in-Jeddah
 Redirect 301 /blog/how-much-does-it-cost-to-move-furniture-in-jeddah/ https://almukhtar-moving.com/blog/furniture-moving-prices-in-Jeddah/
