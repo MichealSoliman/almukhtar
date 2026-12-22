@@ -21,6 +21,13 @@ DirectoryIndex index.html
 # ✅ 4️⃣ منع تصفح المجلدات
 Options -Indexes
 
+# Arabic text files (llms.txt) must be read as UTF-8
+<IfModule mod_headers.c>
+<FilesMatch "\.txt$">
+Header set Content-Type "text/plain; charset=utf-8"
+</FilesMatch>
+</IfModule>
+
 # 🚀 5️⃣ كاش قوي جدًا (مهم للسرعة)
 <IfModule mod_expires.c>
     ExpiresActive On
