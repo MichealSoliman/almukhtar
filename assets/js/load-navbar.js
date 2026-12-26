@@ -24,6 +24,7 @@ const siteServices = [
     { title: "دينا نقل عفش جدة", url: "/furniture-moving-truck-jeddah/", icon: "fas fa-truck" },
     { title: "عمالة نقل عفش بجدة", url: "/furniture-moving-labor-jeddah/", icon: "fas fa-users-cog" },
     { title: "مستودعات تخزين الأثاث", url: "/furniture-storage-warehouses-in-jeddah/", icon: "fas fa-warehouse" },
+    { title: "التخلص من الأثاث القديم", url: "/old-furniture-disposal-jeddah/", icon: "fas fa-trash-alt" },
     { title: "نقل عفش مع الضمان", url: "/guaranteed-furniture-moving-company-jeddah/", icon: "fas fa-shield-alt" }
 ];
 
