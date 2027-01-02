@@ -200,7 +200,7 @@
   <!-- صفحات أحياء مدينة جدة -->
   <url>
     <loc>https://almukhtar-moving.com/areas/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.9</priority>
   </url>
   <url>
@@ -210,7 +210,7 @@
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-alsalama/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -220,7 +220,7 @@
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-alrawda/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -270,12 +270,12 @@
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-alnasim/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-aleazizia/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -285,7 +285,7 @@
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-alhamraa/</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -313,7 +313,7 @@
 
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-abhur-alshamalia/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -443,7 +443,7 @@
   </url>
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-alshiraa/</loc>
-    <lastmod>2026-12-05</lastmod>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
@@ -479,6 +479,11 @@
   <url>
     <loc>https://almukhtar-moving.com/areas/hayu-briman/</loc>
     <lastmod>2026-12-26</lastmod>
+    <priority>0.85</priority>
+  </url>
+  <url>
+    <loc>https://almukhtar-moving.com/areas/hayu-allulu/</loc>
+    <lastmod>2027-01-02</lastmod>
     <priority>0.85</priority>
   </url>
   <url>
